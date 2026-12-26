@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_color">#FFFFFF</color>
+    <color name="text_color">#1C1B1F</color>
+    <color name="btn_color">#5C479E</color>
+    <color name="btn_text">#FFFFFF</color>
+</resources>
